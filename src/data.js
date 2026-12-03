@@ -85,7 +85,6 @@ export const skillGroups = [
 export const featuredProject = {
   id: 'tybeat',
   title: 'Type Beat',
-  badge: 'New',
   tagline: 'Learn 10-finger typing by playing music.',
   description:
     'A rhythm typing game set in an Indonesian rice-field village. Every correct key plays a beat on calung, kendang, gong or angklung, so practice drills turn into songs. Unlock new keys level by level, keep your streak for score multipliers, and earn up to three stars per stage.',
@@ -100,6 +99,39 @@ export const featuredProject = {
   note: 'Best on a laptop or desktop with a physical keyboard.',
   video: { mp4: '/images/projects/tybeat-preview.mp4', webm: '/images/projects/tybeat-preview.webm' },
   poster: '/images/projects/tybeat-poster.jpg',
+};
+
+// Second spotlight in the Work section. Each game has a short looping clip
+// recorded from the real game with bot players (from the yayplay repo).
+export const yayplayProject = {
+  id: 'yayplay',
+  title: 'YayPlay',
+  badge: 'New',
+  tagline: 'A couch party game where your phones are the controllers.',
+  description:
+    'One screen (a TV, laptop or tablet) shows the game, and friends join by scanning a QR code with their phones. No app to install. Six cel-shaded 3D mini-games starring chibi kids in animal onesies, from last-kid-standing brawls to co-op cooking and a two-player garden heist.',
+  highlights: [
+    { icon: 'smartphone', label: 'Phones become touch joysticks, joined by QR code' },
+    { icon: 'globe', label: 'Real-time rooms over a Node and Socket.IO relay' },
+    { icon: 'sparkles', label: 'A new map every round, checked so it plays fair' },
+  ],
+  tags: ['TypeScript', 'Three.js', 'Socket.IO', 'Node.js', 'Vite'],
+  link: 'https://yayplay.fajrsyauqi.com',
+  linkLabel: 'Play YayPlay',
+  note: 'Needs one big screen and 2 to 6 phones.',
+  onesies: ['🐻', '🐸', '🦈', '🦖', '🐱', '🐰', '🐶'],
+  games: [
+    { id: 'bump-island', title: 'Bump Island', players: '2–6', mode: 'Party', blurb: 'Shove everyone off a shrinking island.' },
+    { id: 'paint-splat', title: 'Paint Splat', players: '2–6', mode: 'Party', blurb: 'Paint the most playground in your colour.' },
+    { id: 'copycat-crowd', title: 'Copycat Crowd', players: '2–6', mode: 'Party', blurb: 'Blend into the crowd, then bonk the other players.' },
+    { id: 'pillow-fight', title: 'Pillow Fight', players: '2', mode: 'Duel', blurb: 'Knock your opponent off the bed.' },
+    { id: 'kitchen-rush', title: 'Kitchen Rush', players: '2–4', mode: 'Co-op', blurb: 'Only the Caller sees the orders, so the kitchen runs on shouting.' },
+    { id: 'map-and-runner', title: 'Map & Runner', players: '2', mode: 'Co-op', blurb: 'Sneak through a hedge maze while your partner works the cameras.' },
+  ].map((g) => ({
+    ...g,
+    video: `/images/projects/yayplay/${g.id}.mp4`,
+    poster: `/images/projects/yayplay/${g.id}.jpg`,
+  })),
 };
 
 export const projects = [

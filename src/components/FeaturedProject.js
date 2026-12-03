@@ -1,14 +1,10 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
+import BrowserPreview from './BrowserPreview';
 import Icon from './Icon';
 import Reveal from './Reveal';
 import TechIcon from './TechIcon';
 import { featuredProject as project } from '../data';
 import { burst } from '../lib/confetti';
-
-const prefersReducedMotion = () =>
-  typeof window !== 'undefined' &&
-  window.matchMedia &&
-  window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /** Tiny synthesized drum hit, a nod to the game's every-key-is-a-beat idea. */
 let audioCtx;
@@ -37,91 +33,6 @@ const keys = [
   { key: 'f', label: 'F', pitch: 330, tone: 'bg-mint-pop', pos: '-left-3 top-10 md:-left-6', delay: '' },
   { key: 'j', label: 'J', pitch: 440, tone: 'bg-sunshine', pos: '-right-3 bottom-16 md:-right-6', delay: '[animation-delay:0.8s]' },
 ];
-
-/** Browser-framed autoplaying preview that only plays while on screen. */
-const Preview = () => {
-  const videoRef = useRef(null);
-  const frameRef = useRef(null);
-  const [playing, setPlaying] = useState(false);
-  const [userPaused, setUserPaused] = useState(prefersReducedMotion);
-
-  useEffect(() => {
-    const video = videoRef.current;
-    const frame = frameRef.current;
-    if (!video || !frame || typeof IntersectionObserver === 'undefined') return undefined;
-    const io = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting && !userPaused) {
-          const p = video.play();
-          if (p && p.catch) p.catch(() => setPlaying(false));
-        } else {
-          video.pause();
-        }
-      },
-      { threshold: 0.35 }
-    );
-    io.observe(frame);
-    return () => io.disconnect();
-  }, [userPaused]);
-
-  const toggle = () => {
-    const video = videoRef.current;
-    if (!video) return;
-    if (video.paused) {
-      setUserPaused(false);
-      const p = video.play();
-      if (p && p.catch) p.catch(() => {});
-    } else {
-      setUserPaused(true);
-      video.pause();
-    }
-  };
-
-  return (
-    <div ref={frameRef} className="relative overflow-hidden rounded-feature border border-slate700 bg-ink shadow-subtle">
-      <div className="flex items-center gap-2 border-b border-slate700 px-4 py-3">
-        <span className="h-2.5 w-2.5 rounded-full bg-pink" />
-        <span className="h-2.5 w-2.5 rounded-full bg-sunshine" />
-        <span className="h-2.5 w-2.5 rounded-full bg-mint-pop" />
-        <span className="ml-3 truncate rounded-full bg-charcoal px-3 py-1 text-caption text-fog">
-          tybeat.fajrsyauqi.com
-        </span>
-      </div>
-      <div className="group/video relative aspect-[16/10] bg-charcoal">
-        <video
-          ref={videoRef}
-          className="h-full w-full object-cover"
-          poster={project.poster}
-          muted
-          loop
-          playsInline
-          preload="metadata"
-          onPlay={() => setPlaying(true)}
-          onPause={() => setPlaying(false)}
-          aria-label="Gameplay preview of Type Beat: picking a level on the rice-field map, typing to the beat, then a three-star result screen."
-        >
-          <source src={project.video.webm} type="video/webm" />
-          <source src={project.video.mp4} type="video/mp4" />
-        </video>
-        <button
-          type="button"
-          onClick={toggle}
-          aria-label={playing ? 'Pause preview' : 'Play preview'}
-          className={`absolute bottom-4 right-4 flex h-11 w-11 items-center justify-center rounded-full bg-paper/90 text-ink backdrop-blur transition-all duration-300 ease-spring hover:scale-110 ${
-            playing ? 'opacity-0 focus-visible:opacity-100 group-hover/video:opacity-100' : 'opacity-100'
-          }`}
-        >
-          <Icon name={playing ? 'pause' : 'play'} size={18} />
-        </button>
-        {!playing && (
-          <span className="pointer-events-none absolute left-4 top-4 rounded-full bg-ink/80 px-3 py-1 text-caption font-medium text-paper">
-            Preview
-          </span>
-        )}
-      </div>
-    </div>
-  );
-};
 
 const FeaturedProject = () => {
   const [pressed, setPressed] = useState(null);
@@ -162,7 +73,7 @@ const FeaturedProject = () => {
     <Reveal>
       <article
         ref={sectionRef}
-        aria-labelledby="featured-title"
+        aria-labelledby="tybeat-title"
         className="relative mt-10 rounded-hero bg-charcoal p-6 text-paper sm:p-10 lg:p-12"
       >
         <span className="pointer-events-none absolute -right-16 -top-16 h-64 w-64 rounded-full bg-teal opacity-30 blur-3xl" />
@@ -170,7 +81,15 @@ const FeaturedProject = () => {
 
         <div className="relative grid items-center gap-10 lg:grid-cols-[1.25fr_1fr] lg:gap-12">
           <div className="relative">
-            <Preview />
+            <BrowserPreview
+              url="tybeat.fajrsyauqi.com"
+              poster={project.poster}
+              sources={[
+                { src: project.video.webm, type: 'video/webm' },
+                { src: project.video.mp4, type: 'video/mp4' },
+              ]}
+              label="Gameplay preview of Type Beat: picking a level on the rice-field map, typing to the beat, then a three-star result screen."
+            />
             {keys.map((k) => (
               <button
                 key={k.key}
@@ -199,11 +118,11 @@ const FeaturedProject = () => {
                   <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-teal opacity-75" />
                   <span className="relative inline-flex h-2 w-2 rounded-full bg-teal" />
                 </span>
-                {project.badge} · Live
+                {project.badge ? `${project.badge} · Live` : 'Live'}
               </span>
             </div>
 
-            <h3 id="featured-title" className="mt-5 text-heading-sm text-paper md:text-heading">
+            <h3 id="tybeat-title" className="mt-5 text-heading-sm text-paper md:text-heading">
               {project.title}
             </h3>
             <p className="mt-2 font-display text-subheading font-medium text-mint-pop">{project.tagline}</p>

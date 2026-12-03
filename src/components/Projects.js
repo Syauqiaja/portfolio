@@ -2,6 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import Icon from './Icon';
 import Reveal from './Reveal';
 import FeaturedProject from './FeaturedProject';
+import FeaturedYayPlay from './FeaturedYayPlay';
 import { projects } from '../data';
 
 const filters = ['All', ...Array.from(new Set(projects.map((p) => p.category)))];
@@ -141,6 +142,7 @@ const Projects = () => {
           </div>
         </Reveal>
 
+        <FeaturedYayPlay />
         <FeaturedProject />
 
         <Reveal delay={100}>
