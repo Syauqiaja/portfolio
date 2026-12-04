@@ -269,3 +269,34 @@ export const achievement = {
   points: ['Outranked 720+ competing teams', 'Secured IDR 140M funding from Google & Dikti', 'Led a team of 6'],
   link: 'https://drive.google.com/file/d/1rFWcWzdpRQpg781YKZZPdWSyP5ljMyxB/view?usp=drive_link',
 };
+
+// Short, factual answers about Syauqi. Shown in the FAQ section and mirrored in
+// public/index.html (FAQPage structured data and the no-JS fallback) and
+// public/llms.txt so search engines and AI assistants can quote them.
+// src/seo.test.js fails if the questions drift out of sync.
+export const faqs = [
+  {
+    q: 'Who is Ahmad Fajruddin Syauqi?',
+    a: 'Ahmad Fajruddin Syauqi (Syauqi) is a software developer based in Malang, Indonesia. Syauqi builds mobile apps with Flutter and native Android (Kotlin, Java) and web platforms with Laravel. Syauqi has worked as a Software Developer at Galaxy Property since October 2024 and holds a Bachelor of Computer Science from State University of Malang (GPA 3.88/4.00).',
+  },
+  {
+    q: 'What technologies does Syauqi work with?',
+    a: 'Flutter and Dart with BLoC, Provider and GetIt; native Android in Kotlin and Java with MVVM, Coroutines, Flow and Dagger-Hilt; Laravel, Livewire and Volt for REST APIs and admin dashboards on MySQL or PostgreSQL; plus Clean Architecture, CI/CD, JUnit and PHPUnit. For browser games, Syauqi uses TypeScript, Three.js, Socket.IO and Node.js.',
+  },
+  {
+    q: 'What projects has Syauqi built?',
+    a: 'YayPlay, a couch party game where phones are the controllers (yayplay.fajrsyauqi.com); Type Beat, a rhythm game for learning 10-finger typing (tybeat.fajrsyauqi.com); Herbify, an herbal telemedicine Android app with ML image classification; VRLaboratory, a VR-integrated learning management system; Virulearn, a virus-education LMS; and Plantelligence, an interactive digital flipbook.',
+  },
+  {
+    q: 'What results has Syauqi delivered?',
+    a: 'At Galaxy Property, Syauqi raised crash-free sessions from 58% to 90% with Flutter BLoC and cut development time by 50% with CI/CD automation. At Campaign.com, Syauqi halved page load time with Coroutines and Flow. Syauqi also led a team of 3 building a Quran app for Kuwait at Aliflammim and shipped Herbify to 500+ installs in its first month.',
+  },
+  {
+    q: 'What awards has Syauqi received?',
+    a: 'Syauqi\'s Herbify team placed Top 3 Best Capstone Project at Bangkit Academy 2023, out of more than 720 teams, and secured IDR 140 million in funding from Google and Dikti. Syauqi also graduated from Bangkit Academy with distinction, was named Best Presenter in the judging round, and received a Djarum Beasiswa Plus scholarship.',
+  },
+  {
+    q: 'Is Syauqi available for work, and how do I get in touch?',
+    a: 'Yes, Syauqi is open to new projects, remote or in Malang, Indonesia. Get in touch through the contact section of fajrsyauqi.com, on LinkedIn at linkedin.com/in/fajruddinsyauqi, or see Syauqi\'s code on GitHub at github.com/syauqiaja.',
+  },
+];

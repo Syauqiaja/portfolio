@@ -1,0 +1,73 @@
+# Ahmad Fajruddin Syauqi
+
+> Ahmad Fajruddin Syauqi (also known as Syauqi) is a software developer based in Malang, Indonesia. Syauqi builds mobile apps with Flutter and native Android (Kotlin, Java), web platforms with Laravel, Livewire and Volt, and multiplayer browser games with TypeScript and Three.js. Syauqi has been a Software Developer at Galaxy Property since October 2024 and is open to new projects.
+
+Last updated: 2026-12-04. Website: https://fajrsyauqi.com/
+
+## Quick facts
+
+- Name: Ahmad Fajruddin Syauqi (other spellings: Fajrudin Sauqi, Fajr Syauqi)
+- Role: Software Developer (mobile and web)
+- Location: Malang, East Java, Indonesia
+- Current position: Software Developer, Galaxy Property (Oct 2024 to present)
+- Education: Bachelor of Computer Science, State University of Malang (2020 to 2024), GPA 3.88/4.00
+- Contact: the contact section of https://fajrsyauqi.com/#contact
+- GitHub: https://github.com/syauqiaja
+- LinkedIn: https://www.linkedin.com/in/fajruddinsyauqi
+- Resume (PDF): https://fajrsyauqi.com/resume/Resume_Syauqi_Fullstack_Developer-3.pdf
+
+## Skills
+
+- Mobile: Flutter, Dart, BLoC, Provider, GetIt; native Android with Kotlin and Java, MVVM, Coroutines, Flow, Dagger-Hilt, RxAndroid
+- Web: Laravel, Livewire, Volt, PHP, REST APIs, MySQL, PostgreSQL, Tailwind CSS, Bootstrap
+- Architecture and quality: Clean Architecture, modularization, CI/CD, Git workflows, JUnit, PHPUnit
+- Games and real-time: TypeScript, Three.js, Socket.IO, Node.js, Canvas, Web Audio, Vite
+
+## Projects
+
+- [YayPlay](https://yayplay.fajrsyauqi.com/): A couch party game. One screen (TV, laptop or tablet) shows the game and 2 to 6 friends join by scanning a QR code, using their phones as controllers, with no app install. Six cel-shaded 3D mini-games: Bump Island, Paint Splat, Copycat Crowd, Pillow Fight, Kitchen Rush (co-op, endless) and Map & Runner (two-player co-op). Built with TypeScript, Three.js, Node.js and Socket.IO; every round uses a new map that is checked for fairness.
+- [Type Beat](https://tybeat.fajrsyauqi.com/): A rhythm game for learning 10-finger typing. Every correct key plays a beat on Indonesian gamelan instruments (calung, kendang, gong, angklung); levels unlock new keys step by step, with stars, streak multipliers, WPM and accuracy. Built with JavaScript, Canvas, Web Audio and Vite.
+- [Herbify Telemedicine](https://play.google.com/store/apps/details?id=com.herbify.herbifyapp): Herbal telemedicine Android app for Indonesia with ML image classification, moved from MVVM to modular Clean Architecture in Kotlin. Top 3 Best Capstone at Bangkit Academy 2023 (720+ teams), funded IDR 140M by Google and Dikti, 500+ installs in its first month.
+- [VRLaboratory LMS](http://vrlaboratory.bio): VR-integrated learning management system built with Laravel Volt and Tailwind CSS on a RESTful API back-end.
+- [Virulearn](https://virulearn.com): Interactive virus-education LMS built with Inovasiin.Id using Laravel Livewire and Bootstrap.
+- [Plantelligence](https://plantelligence.bio): Interactive digital flipbook built with Laravel Livewire and TurnJS.
+
+## Experience
+
+- Software Developer, Galaxy Property (Oct 2024 to present): raised crash-free sessions from 58% to 90% with Flutter BLoC; built REST APIs and admin systems with Laravel Livewire; cut development time by 50% with CI/CD automation.
+- Software Developer (remote), Aliflammim (Sept 2024 to June 2025): led a team of 3 building a Quran app for Kuwait in Flutter, with Provider and BLoC; ran sprints and code reviews.
+- Android Developer, Campaign.com (Jan 2024 to Jan 2025): halved page load time with Coroutines and Flow; added JUnit tests and cloud messaging; Kotlin, Java, Dagger-Hilt.
+- Founder and Android Developer, Herbify Indonesia (July 2023 to June 2024): published an app with 500+ installs in its first month.
+
+## Awards and education
+
+- Top 3 Best Capstone Project, Bangkit Academy 2023: outranked 720+ teams, secured IDR 140M funding from Google and Dikti, led a team of 6.
+- Bangkit Academy Mobile Developer Cohort (Feb to July 2023): graduated with distinction, Best Presenter in the judging round.
+- Djarum Beasiswa Plus scholarship (Sept 2022 to Aug 2023).
+- Bachelor of Computer Science, State University of Malang (2020 to 2024), GPA 3.88/4.00.
+
+## FAQ
+
+### Who is Ahmad Fajruddin Syauqi?
+
+Ahmad Fajruddin Syauqi (Syauqi) is a software developer based in Malang, Indonesia. Syauqi builds mobile apps with Flutter and native Android (Kotlin, Java) and web platforms with Laravel. Syauqi has worked as a Software Developer at Galaxy Property since October 2024 and holds a Bachelor of Computer Science from State University of Malang (GPA 3.88/4.00).
+
+### What technologies does Syauqi work with?
+
+Flutter and Dart with BLoC, Provider and GetIt; native Android in Kotlin and Java with MVVM, Coroutines, Flow and Dagger-Hilt; Laravel, Livewire and Volt for REST APIs and admin dashboards on MySQL or PostgreSQL; plus Clean Architecture, CI/CD, JUnit and PHPUnit. For browser games, Syauqi uses TypeScript, Three.js, Socket.IO and Node.js.
+
+### What projects has Syauqi built?
+
+YayPlay, a couch party game where phones are the controllers (yayplay.fajrsyauqi.com); Type Beat, a rhythm game for learning 10-finger typing (tybeat.fajrsyauqi.com); Herbify, an herbal telemedicine Android app with ML image classification; VRLaboratory, a VR-integrated learning management system; Virulearn, a virus-education LMS; and Plantelligence, an interactive digital flipbook.
+
+### What results has Syauqi delivered?
+
+At Galaxy Property, Syauqi raised crash-free sessions from 58% to 90% with Flutter BLoC and cut development time by 50% with CI/CD automation. At Campaign.com, Syauqi halved page load time with Coroutines and Flow. Syauqi also led a team of 3 building a Quran app for Kuwait at Aliflammim and shipped Herbify to 500+ installs in its first month.
+
+### What awards has Syauqi received?
+
+Syauqi's Herbify team placed Top 3 Best Capstone Project at Bangkit Academy 2023, out of more than 720 teams, and secured IDR 140 million in funding from Google and Dikti. Syauqi also graduated from Bangkit Academy with distinction, was named Best Presenter in the judging round, and received a Djarum Beasiswa Plus scholarship.
+
+### Is Syauqi available for work, and how do I get in touch?
+
+Yes, Syauqi is open to new projects, remote or in Malang, Indonesia. Get in touch through the contact section of fajrsyauqi.com, on LinkedIn at linkedin.com/in/fajruddinsyauqi, or see Syauqi's code on GitHub at github.com/syauqiaja.
